@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "safar-landing",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}

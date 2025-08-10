@@ -1,0 +1,8 @@
+# docs & dev helpers
+docs/
+scripts/
+*.map
+README*.md
+
+# optional: don't overwrite live theme settings on deploy
+config/settings_data.json
